@@ -1,17 +1,23 @@
 # Wallet Development Skills
 
-区块链钱包开发相关 Agent Skills 集合。
+面向区块链钱包与 Web3 前端的两套审查工具，可单独使用，也可联合评审。
 
-## Skills
+| 想确认的问题 | 选择的 Skill | 调用示例 |
+| --- | --- | --- |
+| 资产、密钥和权限是否安全？ | [wallet-security-review](./wallet-security-review/SKILL.md) | `$wallet-security-review 只审暂存区，核对转账金额和签名参数。` |
+| 用户能否核对操作、判断结果并从错误中恢复？ | [wallet-ux-review](./wallet-ux-review/SKILL.md) | `$wallet-ux-review 根据这组截图评审转账确认和失败重试流程。` |
 
-1. [Wallet Security Review](./wallet-security-review/SKILL.md) — 区块链钱包 / Web3 前端项目安全代码审查。覆盖密钥与敏感数据、数值精度与大数运算、交易与风控、dapp 授权与注入防护、供应链依赖、日志与信息泄露六大类风险，输出 P0/P1/P2 分级安全审查报告
-2. [Wallet UX Review](./wallet-ux-review/SKILL.md) — 区块链钱包 / Web3 前端项目用户体验优化审查。覆盖金额与数据展示、交易流程体验、状态与稳定性、隐私与安全体验、错误处理与恢复、网络与链切换、引导与教育、可读性与本地化八大类，输出 P0/P1/P2 分级体验优化报告
+两套审查都按实际影响分为 P0、P1、P2，证据不足的事项单列。联合评审时，同一根因只计一次。例如确认金额与签名金额不符，由安全审查记录，体验审查补充用户在哪一步受到误导。
 
-## Install
+## 安装
 
 ```sh
-npx skills add vanishcode/wallet-development-skills
+npx skills add satoru-labs/wallet-development-skills
 ```
+
+## 输出
+
+默认将 Markdown 报告写入受审仓库根目录。只需对话反馈时，在请求中注明「只读，不写文件」。仅提供代码片段或截图时直接在对话中回复。
 
 ## License
 
